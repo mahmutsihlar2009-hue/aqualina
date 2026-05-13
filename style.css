@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f9fb;
+    color:#333;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* Navbar */
+
+.navbar{
+    background:#003049;
+}
+
+.navbar-brand,
+.nav-link{
+    color:white !important;
+}
+
+.nav-link:hover{
+    color:#fcbf49 !important;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("img/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:60px;
+    font-weight:700;
+}
+
+.hero li{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.btn-custom{
+    background:#fcbf49;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    margin-top:20px;
+}
+
+.btn-custom:hover{
+    background:#ff9f1c;
+}
+
+.sea-benefits{
+    background: rgba(2, 2, 41, 0.88);
+    padding: 40px;
+    border-radius: 22px;
+    margin: 50px auto;
+    max-width: 950px;
+    text-align: center;
+    box-shadow: 0 0 25px rgba(32, 30, 30, 0.856);
+}
+
+.sea-benefits h2{
+    color: #1bc7b0;
+    font-size: 40px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.benefit-box{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.benefit-box p{
+    background: rgba(0, 0, 0, 0.74);
+    color: #f8f8f8;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.benefit-box p:hover{
+    transform: scale(1.03);
+    background: rgb(68, 64, 64);
+}
+
+
+/* Genel */
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    color:#003049;
+    font-weight:700;
+}
+
+.text-content{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Kartlar */
+
+.card-box{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+.card-box:hover{
+    transform:translateY(-10px);
+}
+
+.card-box img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+/* GALERİ */
+.galeri-kare{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 20px;
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.galeri-kare:hover{
+    transform: scale(1.03);
+}
+
+/* Faydalar */
+
+.fayda-listesi{
+    font-size:18px;
+    line-height:2;
+}
+
+/* Footer */
+footer {
+    background: #02131f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.social-icons {
+    margin-top: 15px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.social-icons img {
+    width: 35px;
+    height: 35px;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+}
+/* Reklam */
+
+#reklamKutusu{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+
+    width:300px;
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+
+    display:none;
+
+    z-index:999;
+}
+
+#reklamKutusu img{
+    width:100%;
+}
+
+.reklam-icerik{
+    padding:15px;
+}
+
+#kapatBtn{
+    width:100%;
+    border:none;
+    background:red;
+    color:white;
+    padding:10px;
+}
+
+
+.inner_contact {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    width: 80%;
+}
+
+.child_contact {
+    flex-basis: 50%;
+}
+
+.child_contact form {
+    padding: 50px 40px;
+    background: #244c52;
+    border-radius: 7px;
+}
+
+.child_contact form input,textarea {
+
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #24292d;
+    border-radius: 20px;
+    transition: .3s ease-in;
+} 
+.child_contact form input,textarea:focus{
+    color: white;
+}
+.child_contact form input:last-child{
+    background: #24caac;
+    border: 1px solid #24caac;
+    transition: .3s;
+}
+.child_contact form input:last-child:hover{
+    background: transparent;
+    color: #fff;
+}
